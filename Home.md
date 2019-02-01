@@ -18,7 +18,7 @@ This repository contains generated files and a checksum.
 
 6. Studio displays the Import from Source Control fields.
 
-7. Enter git repository - https://github.com/deepakvednegi/advancediconlinkwidget/
+7. Enter git repository - https://github.com/deepakvednegi/advancediconlinkwidget.git
 
 8. Enter your github credentials to connect.
 
